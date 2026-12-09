@@ -412,7 +412,7 @@ pub struct App {
     /// The live control port, with `--control` (ADR 0104).
     #[cfg(not(target_arch = "wasm32"))]
     pub(crate) remote: Option<crate::remote::Remote>,
-    /// The pen of the main window (craft-tablet): its pressure reaches the frame as a touch
+    /// The pen of the main window (craft-tablet): its pressure reaches the frame as the pen
     /// force, which `brushtool::frame_pressure` reads. `None` headless and in tests.
     #[cfg(not(target_arch = "wasm32"))]
     pub(crate) tablet: Option<craft_tablet::egui::Tablet>,

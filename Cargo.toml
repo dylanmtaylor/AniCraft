@@ -63,7 +63,7 @@ craft-ui = { git = "https://github.com/storytold/craft-libs", rev = "dd63284c27a
 # Pen tablet input on every desktop (src/app.rs, `App::new`): pressure as the frame's touch force.
 # DRAFT: pinned to storytold/craft-libs#6999 until it (and #6783, #6780 under it) merges, then
 # moved to that merged main rev with every craft-libs crate.
-craft-tablet = { git = "https://github.com/storytold/craft-libs", rev = "22145698bd491aa5a5af75d373e064313cdae030", features = ["egui", "wayland"] }
+craft-tablet = { git = "https://github.com/storytold/craft-libs", rev = "ee27755c611b25c4ff7087a386780a3e27d31989", features = ["egui", "wayland"] }
 # The GPU stage (ADR 0019) uses the wgpu that eframe's egui-wgpu brings, with the same
 # (default) features, so the tree keeps one wgpu build.
 wgpu = "30"
